@@ -1,0 +1,11 @@
+{
+  "name": "koda-demos-monorepo",
+  "private": true,
+  "scripts": {
+    "build:taller": "cd demo-taller && npm install && npm run build -- --base=/taller/ --outDir=../dist/taller --emptyOutDir",
+    "build:consultorio": "cd demo-consultorio && npm install && npm run build -- --base=/consultorio/ --outDir=../dist/consultorio --emptyOutDir",
+    "build:catalogo": "cd demo-catalogo && npm install && npm run build -- --base=/catalogo/ --outDir=../dist/catalogo --emptyOutDir",
+    "build:cabanias": "cd demo-cabanias && npm install && npm run build -- --base=/cabanias/ --outDir=../dist/cabanias --emptyOutDir",
+    "build": "npm run build:taller && npm run build:consultorio && npm run build:catalogo && npm run build:cabanias"
+  }
+}
