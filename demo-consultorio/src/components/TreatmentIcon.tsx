@@ -1,0 +1,35 @@
+import {
+  Activity,
+  Bone,
+  Droplets,
+  Flame,
+  HeartPulse,
+  Leaf,
+  ScanFace,
+  Scissors,
+  ShieldCheck,
+  Smile,
+  Sparkles,
+  Sun,
+  Stethoscope,
+  Zap,
+  type LucideIcon,
+} from 'lucide-react'
+import type { IconName } from '../types'
+
+export const TREATMENT_ICONS: Record<IconName, LucideIcon> = {
+  stethoscope: Stethoscope,
+  shield: ShieldCheck,
+  sparkles: Sparkles,
+  smile: Smile,
+  activity: Activity,
+  heart: HeartPulse,
+  bone: Bone,
+  zap: Zap,
+  droplets: Droplets,
+  sun: Sun,
+  scissors: Scissors,
+  scan: ScanFace,
+  leaf: Leaf,
+  flame: Flame,
+}
