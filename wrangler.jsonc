@@ -1,6 +1,10 @@
 {
   "name": "koda-demos",
   "compatibility_date": "2026-12-22",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "demos.kodasystems.com.ar", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
